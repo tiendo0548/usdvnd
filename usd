@@ -1,0 +1,18 @@
+package jec2;
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        final int N = 23000;
+        long tienVnd;
+        Long tienUsd;
+        System.out.println("ti gia 1usd = 23000vnd");
+        Scanner scan = new Scanner(System.in);
+        System.out.print("nhap vao so usd:");
+        tienUsd = Long.parseLong(scan.nextLine());
+        tienVnd = tienUsd* N;
+        System.out.println("=" + tienVnd);
+    }
+}
+    
